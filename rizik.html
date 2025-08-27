@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Halilovic Rizik.ba</title>
+</head>
+<body>
+    <div class="nav-bar">
+        <div class="logo">
+            <img src="img/logo.png" alt="Halilovic Rizik Logo">
+        </div>
+
+        <div class="heading">
+            <h1>Halilovic Rizik; Best Shops in Europe</h1>
+            <a id="cartModal">Pogledaj Korpu</a>
+        </div>
+    </div>
+    <hr>
+    
+    <div id="listOfProducts">
+        <div class="product">
+            <img src="img/artikal (2).jpg" alt="Artikal">
+            <h3>Sveska linije/kocke</h3>
+            <p data-key="0" data-price="7.00">7.00/komad</p>
+            <button onclick="kupi(this)">Kupi</button>
+        </div><br><hr>
+        <div class="product">
+            <img src="img/artikal (13).jpg" alt="Artikal">
+            <h3>Sveska linije/kocke</h3>
+            <p data-key="1" data-price="7.00">7.00/komad</p>
+            <button onclick="kupi(this)">Kupi</button>
+        </div><br><hr>
+        <div class="product">
+            <img src="img/artikal (15).jpg" alt="Artikal">
+            <h3>Sveska linije/kocke</h3>
+            <p data-key="2" data-price="7.00">7.00/komad</p>
+            <button onclick="kupi(this)">Kupi</button>
+        </div><br><hr>
+        <div class="product">
+            <img src="img/artikal (27).jpg" alt="Artikal">
+            <h3>Sveska linije/kocke</h3>
+            <p data-key="3" data-price="7.00">7.00/komad</p>
+            <button onclick="kupi(this)">Kupi</button>
+        </div><br><hr>
+        <div class="product">
+            <img src="img/artikal (32).jpg" alt="Artikal">
+            <h3>Sveska linije/kocke</h3>
+            <p data-key="4" data-price="7.00">7.00/komad</p>
+            <button onclick="kupi(this)">Kupi</button>
+        </div><br><hr>
+        <div class="product">
+            <img src="img/artikal (22).jpg" alt="Artikal">
+            <h3>Kofer za šminku za šminkom</h3>
+            <p data-key="5" data-price="120.00">120.00</p>
+            <button onclick="kupi(this)" class="btn1">Kupi</button>
+        </div><br><hr>
+        <div class="product">
+            <img src="img/artikal (25).jpg" alt="Artikal">
+            <h3>Igra za učenje engleskog jezika Go Go English</h3>
+            <p data-key="6" data-price="150.00">150.00</p>
+            <button onclick="kupi(this)" class="btn2">Kupi</button>
+        </div><br><hr>
+        <div class="product">
+            <img src="img/artikal (30).jpg" alt="Artikal">
+            <h3>Slušalice za djecu Cat</h3>
+            <p data-key="7" data-price="30.00">30.00</p>
+            <button onclick="kupi(this)" class="btn3">Kupi</button>
+        </div><br><hr>
+        <div class="product">
+            <img src="img/artikal (8).jpg" alt="Artikal">
+            <h3>24 flomastera (paklo)</h3>
+            <p data-key="8" data-price="25.00">25.00</p>
+            <button onclick="kupi(this)" class="btn4">Kupi</button>
+        </div><br><hr>
+        <div class="product">
+            <img src="img/artikal (23).jpg" alt="Artikal">
+            <h3>36 drvenih bojica. Proizvodnja: Njemačka</h3>
+            <p data-key="9" data-price="10.00">10.00</p>
+            <button onclick="kupi(this)" class="btn5">Kupi</button>
+        </div><hr>
+    </div>
+
+    <div id="cart">
+        <h1>Korpa</h1>
+        <button id="closeCart">X</button>
+        <button id="remEv" class="btn6">Izbriši sve iz korpe</button>
+        <div id="cartItems"></div>
+        <h4 id="total">Total: <h2 id="totalOfEv"></h2></h4>
+        <button id="buy" class="btn6">Kupi sve iz korpe</button>
+    </div>
+
+    <script src="js/rizik.js"></script>
+</body>
+</html>
